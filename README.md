@@ -307,8 +307,9 @@ Cargo inputs and this fork's existing V8 artifact resolver. It publishes both to
 `~/.local/state/codex-fork/installed.json`. Required commands are Python 3,
 Git, Cargo, rustc, a C compiler, CMake and pkg-config. Rust comes from rustup;
 Ubuntu system prerequisites can be installed with
-`sudo apt-get install build-essential cmake pkg-config git`. Public dependency
-and build-artifact downloads are needed for a clean build.
+`sudo apt-get install build-essential cmake pkg-config git libssl-dev`.
+The native build uses the OpenSSL headers from `libssl-dev`. A clean
+build downloads public dependencies and build artifacts.
 
 Accepted actions are `--help`, `--list-components`, `--export-selection`,
 `--detect`, `--default`, `--all`, `--select codex_cli`,
