@@ -1,5 +1,7 @@
 # Codex CLI Fork — Goal shortcuts and Code Mode
 
+This repository is part of [Mt_stack](https://github.com/mikaeltorni/mt_stack), a collection of independent Linux setup projects.
+
 Codex CLI Fork is a terminal coding agent based on OpenAI Codex, with native Goal shortcuts and a source installer for Codex and the Code Mode host.
 
 [![Last commit](https://img.shields.io/github/last-commit/mikaeltorni/codex)](https://github.com/mikaeltorni/codex/commits/main)
