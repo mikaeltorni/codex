@@ -30,7 +30,7 @@ git fetch --no-tags upstream "refs/tags/${RELEASE_TAG}:refs/remotes/upstream/rel
 git merge --no-ff "refs/remotes/upstream/releases/${RELEASE_TAG}"
 ```
 
-Do not squash upstream releases. The retained ref lets Phrase Automation's Git
+Do not squash upstream releases. The retained ref lets Linux Keyboard Workflows's Git
 counters exclude official ancestors while continuing to count unpublished fork
 changes. A local tag alone is not a remote-tracking ref and does not provide
 that distinction. Keep these release refs during remote-ref cleanup.

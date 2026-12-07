@@ -274,7 +274,7 @@ changed. Neither command pushes the fork. Do not squash official releases or
 merge obsolete build branches only to retain their history; use archive tags
 or bundles for that purpose.
 
-Phrase Automation's pending-work counters subtract commits reachable from
+Linux Keyboard Workflows's pending-work counters subtract commits reachable from
 remote-tracking refs. Retaining `upstream/releases/<tag>` excludes upstream
 release commits without hiding unpublished custom changes. A tag fetched only
 under `refs/tags/` does not provide that distinction. Preserve the upstream
