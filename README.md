@@ -10,9 +10,11 @@ Codex CLI Fork is a terminal coding agent based on OpenAI Codex, with native Goa
 
 [Fork source install](#standalone-fork-installer-and-selection-menu) · [Goal shortcuts](#goal-shortcuts) · [Fork FAQ](#codex-cli-fork-faq) · [Upstream quickstart](#upstream-codex-cli-quickstart)
 
-From a checkout of this fork, list its component before starting the native build:
+Clone the fork and list its installer component:
 
 ```bash
+git clone --depth 1 https://github.com/mikaeltorni/codex.git
+cd codex
 bash install.sh --list-components
 ```
 
